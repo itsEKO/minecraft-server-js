@@ -1,0 +1,17 @@
+{
+  "name": "minecraft-server-node",
+  "version": "1.0.0",
+  "description": "A basic Minecraft server using node-minecraft-protocol allowing any modern version to join.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "minecraft-data": "^3.101.0",
+    "minecraft-protocol": "^1.62.0",
+    "prismarine-chunk": "^1.39.0",
+    "sqlite3": "^5.1.7",
+    "vec3": "^0.1.10",
+    "simplex-noise": "^3.0.0"
+  }
+}
